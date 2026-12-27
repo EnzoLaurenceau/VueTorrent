@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.42.0](https://github.com/VueTorrent/VueTorrent/compare/v2.41.0...v2.42.0) (2026-12-27)
+
+
+### Features
+
+* smart filter in ServerPathField ([#3137](https://github.com/VueTorrent/VueTorrent/issues/3137)) ([5607c03](https://github.com/VueTorrent/VueTorrent/commit/5607c033dc610be08148046a01d3638d2c9e67da))
+* vuetorrent-backend status icon ([#3156](https://github.com/VueTorrent/VueTorrent/issues/3156)) ([5d7fb71](https://github.com/VueTorrent/VueTorrent/commit/5d7fb718b5a37c5031247051c2ec0f0f01141fa5))
+
+
+### Bug Fixes
+
+* **Cookies:** Keep the picked month when setting the expiration date [fix] ([#3150](https://github.com/VueTorrent/VueTorrent/issues/3150)) ([e2c68fc](https://github.com/VueTorrent/VueTorrent/commit/e2c68fcb03dabadf8fc82ff0d76d46c5dd1f2899))
+* **filterPresets:** Compare the filter type whenever it combines two or more filters [fix] ([#3158](https://github.com/VueTorrent/VueTorrent/issues/3158)) ([48dda15](https://github.com/VueTorrent/VueTorrent/commit/48dda1523cee6638f7c7cc39c3ae1a57c9470012))
+* **helpers:** Don't swallow closing brackets or quotes into comment links [fix] ([#3127](https://github.com/VueTorrent/VueTorrent/issues/3127)) ([bbb724b](https://github.com/VueTorrent/VueTorrent/commit/bbb724b674170adcb9c86bb72a7b0994118b096d))
+* **helpers:** Keep a query without a path in comment links [fix] ([#3153](https://github.com/VueTorrent/VueTorrent/issues/3153)) ([171e355](https://github.com/VueTorrent/VueTorrent/commit/171e355536f5b33822d341ec82800664af436717))
+* **ratio:** Treat an infinite share ratio (-1) as infinite [fix] ([#3157](https://github.com/VueTorrent/VueTorrent/issues/3157)) ([9d605ef](https://github.com/VueTorrent/VueTorrent/commit/9d605efdbeeec46ef0cfe808281f45f8d9a35a0b))
+* **search:** Match a quoted dash literally [fix] ([#3152](https://github.com/VueTorrent/VueTorrent/issues/3152)) ([e4ba44d](https://github.com/VueTorrent/VueTorrent/commit/e4ba44d1332e06529015370826c28890f52e0b64))
+* **sort:** Sort unlimited limits after finite limits [fix] ([#3135](https://github.com/VueTorrent/VueTorrent/issues/3135)) ([5c3657e](https://github.com/VueTorrent/VueTorrent/commit/5c3657e4b8bee69c381bce0a30050e61f6f16972))
+* **treeview:** resolve stale row on long press in virtual scroll [fix] ([#3161](https://github.com/VueTorrent/VueTorrent/issues/3161)) ([ca52675](https://github.com/VueTorrent/VueTorrent/commit/ca52675b4ab85faa173fd434b43fbcc6e87b51c2))
+
 ## [2.41.0](https://github.com/VueTorrent/VueTorrent/compare/v2.40.0...v2.41.0) (2026-12-26)
 
 
